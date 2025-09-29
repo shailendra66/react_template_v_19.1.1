@@ -1,0 +1,41 @@
+.product-card {
+  margin: 100px auto 30px auto;
+  padding: 35px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 18px;
+  background-color: #ffffff;
+}
+
+.product-card:hover {
+  transform: scale(1.07);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+.product-card .card-title {
+  font-weight: 700;
+  font-size: 1.9rem;
+  margin-bottom: 15px;
+}
+
+.product-card .card-text {
+  font-size: 1.15rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.product-card h5 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.product-card .btn-primary {
+  width: 100%;
+  font-weight: 600;
+  padding: 12px 0;
+  font-size: 1.15rem;
+}

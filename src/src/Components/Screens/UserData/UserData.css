@@ -1,0 +1,24 @@
+.users-container {
+  margin-top: 50px;
+}
+
+.users-title {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.user-card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-card-title {
+  font-weight: 600;
+}
+
+.user-card-subtitle {
+  color: gray;
+}
+
+.user-card-text strong {
+  font-weight: 500;
+}
